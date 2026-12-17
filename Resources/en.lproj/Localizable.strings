@@ -163,6 +163,8 @@
 "全部世界语种 (%@)" = "All Languages (%@)";
 "使用自定义目标：「%@」" = "Use custom target “%@”";
 "按 ↩ 回车或点击直接生效" = "Press ↩ or click to apply";
+"跟随默认目标语言" = "Use default target language";
+"与「默认目标语言」保持一致" = "Same as Target language";
 
 /* Translation/ProviderAddAndPresetPopover.swift */
 "搜索厂商或服务（如 DeepSeek、豆包、腾讯、Ollama）…" = "Search providers (DeepSeek, Doubao, Ollama…)";
@@ -322,6 +324,8 @@
 "默认翻译引擎" = "Translation engine";
 "从「模型与服务」池中挑选默认翻译引擎（同时用于截图翻译与划词 / 文本翻译）" = "Default service from Services tab (shared by screenshot and selection/text translation)";
 "默认目标语言" = "Target language";
+"原地替换目标语言" = "Translate & Replace target";
+"「翻译并原地替换」使用的目标语言；选「跟随默认目标语言」时与默认目标语言一致。划词翻译始终使用默认目标语言" = "Target language for Translate & Replace. Choose “Use default target language” to match Target language. Selection translation always uses Target language";
 "截图翻译展示方式" = "Screenshot display";
 "跟随鼠标" = "Follow Cursor";
 "固定位置" = "Fixed Position";

@@ -431,6 +431,8 @@ enum DebugSettingsSnapshot {
 
         LanguagePickerPopover.shared.show(anchoredTo: anchor, current: .autoZhEn, dark: true, onPick: { _ in })
         render(LanguagePickerPopover.shared.debugContentView, "language")
+        LanguagePickerPopover.shared.showReplaceTarget(anchoredTo: anchor, current: nil, dark: true, onPick: { _ in })
+        render(LanguagePickerPopover.shared.debugContentView, "replace-language")
         LanguagePickerPopover.shared.showSource(anchoredTo: anchor, current: .auto, dark: true, onPick: { _ in })
         render(LanguagePickerPopover.shared.debugContentView, "source-language")
 

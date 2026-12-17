@@ -102,6 +102,7 @@ final class TranslationSettingsWindow: NSObject, NSWindowDelegate, NSTableViewDa
     var isAPIKeyRevealed = false
     var isAdvancedExpanded = false
     var targetLangPill: GeekDropdownPill!
+    var replaceTargetLangPill: GeekDropdownPill?
 
     var tableView: NSTableView!
     var addBtn: GeekButton!
